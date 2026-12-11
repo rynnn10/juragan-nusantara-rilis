@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- Halaman undangan mabar. Diunggah sebagai index.html ke repo rilis (GitHub Pages).
+     ?k=123456 -> buka game ke room itu; belum ada game -> unduh APK. -->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan mabar Nusapoli</title>
+<meta property="og:title" content="Ayo mabar Nusapoli!">
+<meta property="og:description" content="Ketuk untuk masuk ke room permainan.">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px; box-sizing: border-box;
+    background: radial-gradient(circle at top, #8c2f2f, #1a0b14 70%); color: #fff; font: 17px system-ui, sans-serif; text-align: center; }
+  main { width: 100%; max-width: 380px; background: #2a1220; border: 2px solid #ffd166; border-radius: 24px; padding: 28px 22px; box-sizing: border-box; }
+  h1 { margin: 0; color: #ffd166; font-size: 34px; letter-spacing: 2px; }
+  #kode { display: flex; gap: 6px; justify-content: center; margin: 18px 0; }
+  #kode b { width: 44px; padding: 10px 0; background: #fffaf0; color: #1c2533; border-radius: 10px; font-size: 30px; }
+  a { display: block; margin: 12px 0; padding: 16px; border-radius: 14px; font-weight: 700; text-decoration: none; background: #12a36d; color: #fff; }
+  a.unduh { background: #e08e0b; }
+  p { color: #d9c7d0; font-size: 14px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<main>
+  <h1>NUSAPOLI</h1>
+  <p id="judul">Kamu diundang mabar!</p>
+  <div id="kode"></div>
+  <a id="masuk" href="#">Masuk Room</a>
+  <a class="unduh" id="unduh" href="https://github.com/rynnn10/juragan-nusantara-rilis/releases/latest/download/Nusapoli.apk">Unduh game (Android)</a>
+  <p id="catatan">Belum punya game? Unduh, pasang, lalu <b>ketuk lagi link undangan ini</b>.<br>
+    Tombol tidak bereaksi? Buka halaman ini di Chrome.</p>
+</main>
+<script>
+  var k = new URLSearchParams(location.search).get("k") || "";
+  var apk = document.getElementById("unduh").href;
+  var masuk = document.getElementById("masuk");
+  if (!/^\d{6}$/.test(k)) {
+    masuk.style.display = "none";
+    document.getElementById("judul").textContent = "Permainan papan jual beli tanah Nusantara.";
+  } else {
+    document.getElementById("kode").innerHTML = k.split("").map(function (c) { return "<b>" + c + "</b>"; }).join("");
+    if (/android/i.test(navigator.userAgent)) {
+      // sudah terpasang: game terbuka; belum: browser_fallback_url mengunduh APK
+      masuk.href = "intent://join/" + k + "#Intent;scheme=nusapoli;package=com.juragannusantara.game;S.browser_fallback_url=" + encodeURIComponent(apk) + ";end";
+      location.href = masuk.href;  // sebagian browser hanya mau lewat ketukan tombol
+    } else {
+      masuk.style.display = "none";
+      document.getElementById("catatan").textContent = "Buka link ini di HP Android, atau isi kode di atas pada menu Mabar Online.";
+    }
+  }
+</script>
+</body>
+</html>
