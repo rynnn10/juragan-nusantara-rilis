@@ -33,7 +33,8 @@ Tujuan: jadi juragan terakhir yang tidak bangkrut. Bila host memilih batas 20, 3
 
 - Setelah keliling 1 putaran, petak tanpa pemilik bisa dibeli. Tidak ada lelang.
 - Bangun hanya saat berhenti **lagi** di tanah sendiri, satu bangunan tiap kunjungan: 4 rumah lalu hotel. Tidak perlu punya satu warna penuh. Persediaan 48 rumah, 16 hotel.
-- Butuh uang: jual aset ke bank setengah harga. Bangunan dijual dulu, baru tanahnya.
+- Butuh uang: jual bangunan setengah harga, lalu gadaikan tanahnya (dapat setengah harga, tanpa sewa). Tebus: uang gadai + 10%, hanya oleh pemiliknya. Kartu bebas Penjara bisa dijual Rp150.000.
+- Bangkrut dengan tanah tergadai: utang ke pemain, tanah pindah ke penagih tetap tergadai. Utang ke bank, kembali ke bank.
 - Tidak sanggup bayar: bangkrut, aset pindah ke penagih atau kembali ke bank.
 
 ### Sewa
@@ -60,6 +61,9 @@ Masuk lewat petak Ditangkap, kartu tertentu, atau tiga kali dobel. Keluar dengan
 - Kartu Kesempatan / Dana Umum muncul dulu di semua HP, baru karakter bergerak.
 
 **Permainan**
+- Angka 1, 2, 3 muncul di petak yang dilewati sesuai dadu; tombol keputusan muncul sebagai popup.
+- Gadai dan tebus tanah, jual kartu bebas Penjara, 62 kartu dengan keterangan jelas membayar atau menerima.
+- Emoji animasi di atas karakter.
 - Bot untuk mengisi kursi kosong.
 - Roda urutan bermain yang sinkron di semua HP.
 - Jeda (pemain lain boleh melanjutkan sesudah 20 detik), replay 3 langkah terakhir, lihat aset semua pemain, mutasi bank, riwayat kartu.
@@ -68,6 +72,8 @@ Masuk lewat petak Ditangkap, kartu tertentu, atau tiga kali dobel. Keluar dengan
 - Profil pemain (nama, karakter, kota asal, semboyan) yang bisa dipulihkan dengan kode.
 
 **Mabar**
+- Obrolan suara lewat tombol Mic (tertinggal sekitar 1 detik).
+- Permainan yang sudah berjalan tidak bisa dimasuki pemain baru.
 - Online lewat kode room 6 angka atau **link undangan** (WhatsApp, medsos). Yang belum punya game ditawari unduhan.
 - Wi-Fi / hotspot tanpa internet.
 - Karakter di room tidak boleh sama; MULAI terkunci sampai salah satu mengganti.
