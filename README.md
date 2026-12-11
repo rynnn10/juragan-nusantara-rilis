@@ -72,7 +72,7 @@ Masuk lewat petak Ditangkap, kartu tertentu, atau tiga kali dobel. Keluar dengan
 - Profil pemain (nama, karakter, kota asal, semboyan) yang bisa dipulihkan dengan kode.
 
 **Mabar**
-- Obrolan suara lewat tombol Mic (tertinggal sekitar 1 detik).
+- Obrolan suara lewat tombol Mic dengan peredam kebisingan (tertinggal sekitar 1 detik).
 - Permainan yang sudah berjalan tidak bisa dimasuki pemain baru.
 - Online lewat kode room 6 angka atau **link undangan** (WhatsApp, medsos). Yang belum punya game ditawari unduhan.
 - Wi-Fi / hotspot tanpa internet.
