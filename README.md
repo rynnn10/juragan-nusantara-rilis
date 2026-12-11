@@ -61,7 +61,8 @@ Masuk lewat petak Ditangkap, kartu tertentu, atau tiga kali dobel. Keluar dengan
 - Kartu Kesempatan / Dana Umum muncul dulu di semua HP, baru karakter bergerak.
 
 **Permainan**
-- Tiga peta: Nusantara (rupiah), Dunia (negara, dolar), Antariksa (planet dan galaksi, Kredit Galaksi). Dipilih lewat voting sebelum mulai, seri diundi.
+- Setiap update punya gambar sebelum dan sesudah (popup update dan Riwayat versi).
+- Tiga peta dengan aturan khas: Nusantara (klasik), Dunia (Bank Sitaan), Wisata (gaji dua kali bila pas di START). Ada pratinjau 3D, dipilih lewat voting, seri diundi.
 - Angka 1, 2, 3 muncul di petak yang dilewati sesuai dadu; tombol keputusan muncul sebagai popup.
 - Gadai dan tebus tanah, jual kartu bebas Penjara, 62 kartu dengan keterangan jelas membayar atau menerima.
 - Emoji animasi di atas karakter.
