@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk dengan Google</title>
+<style>
+  body { font-family: sans-serif; background: #2a0a10; color: #fff; text-align: center; padding: 40px 20px; }
+  h1 { color: #ffd166; font-size: 22px; }
+  #tombol { display: flex; justify-content: center; margin: 24px 0; min-height: 44px; }
+  p { max-width: 420px; margin: 12px auto; line-height: 1.5; }
+</style>
+<h1>Simpan akun game dengan Google</h1>
+<p>Lanjutkan <b>hanya</b> bila kamu baru saja menekan tombol Google di dalam game. Jangan lanjutkan bila tautan ini dikirim orang lain.</p>
+<div id="tombol"></div>
+<p id="status">Memuat...</p>
+<script src="https://accounts.google.com/gsi/client"></script>
+<script>
+  const SERVER = 'https://script.google.com/macros/s/AKfycbyGeE6o2H3ZgKuR0OiVmSGHEDvdY2iqA03Bx59PcO-vXl_GzImaChCEG8fixMdi3k7MBA/exec';
+  const nonce = new URLSearchParams(location.search).get('n') || '';
+  const status = (t) => document.getElementById('status').textContent = t;
+
+  async function mulai() {
+    if (!/^[0-9a-f]{32}$/.test(nonce)) return status('Buka halaman ini dari tombol di dalam game.');
+    const info = await (await fetch(SERVER + '?action=login_info')).json();
+    if (!info.client) return status('Login Google belum diaktifkan.');
+    google.accounts.id.initialize({
+      client_id: info.client,
+      callback: async (r) => {
+        status('Memeriksa...');
+        const out = await (await fetch(SERVER, { method: 'POST', body: JSON.stringify({ n: nonce, token: r.credential }) })).json();
+        status(out.ok ? 'Berhasil. Kembali ke game.' : (out.error || 'Gagal, coba lagi.'));
+      },
+    });
+    google.accounts.id.renderButton(document.getElementById('tombol'), { theme: 'filled_blue', size: 'large', text: 'continue_with' });
+    status('Akun Google-mu hanya dipakai untuk mengenali profil. Email dan nama tidak disimpan.');
+  }
+  mulai().catch(() => status('Server tidak terjangkau. Muat ulang halaman.'));
+</script>
+</html>
