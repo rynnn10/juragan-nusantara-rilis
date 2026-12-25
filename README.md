@@ -90,6 +90,14 @@ Masuk lewat petak Ditangkap, kartu tertentu, atau tiga kali dobel. Keluar dengan
 - Batas waktu: giliran 90 detik, voting pemain keluar 30 detik. Lewat batas, dijalankan bot.
 - Bagikan APK ke teman, kirim pengaduan lewat WhatsApp.
 
+## Main di browser
+
+https://rynnn10.github.io/juragan-nusantara-rilis/main/ , tanpa memasang apa pun. Versinya selalu sama dengan APK.
+
+- Bisa mabar online dengan pemain aplikasi, juga lewat link undangan.
+- Tidak ada mabar Wi-Fi/Hotspot (browser tidak mengizinkan). Obrolan suara di browser belum dicoba.
+- Unduhan pertama sekitar 58 MB.
+
 ## Cara mabar
 
 **Online:** satu orang tekan **Mabar Online**, **Buat Room**, lalu **Bagikan link**. Teman mengetuk link itu atau mengisi kodenya di **Gabung**. HP host harus tetap membuka game.

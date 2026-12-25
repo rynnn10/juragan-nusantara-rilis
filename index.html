@@ -26,6 +26,7 @@
   <p id="judul">Kamu diundang mabar!</p>
   <div id="kode"></div>
   <a id="masuk" href="#">Masuk Room</a>
+  <a class="unduh" id="web" href="main/">Main di browser</a>
   <a class="unduh" id="unduh" href="https://github.com/rynnn10/juragan-nusantara-rilis/releases/latest/download/Nusapoli.apk">Unduh game (Android)</a>
   <p id="catatan">Belum punya game? Unduh, pasang, lalu <b>ketuk lagi link undangan ini</b>.<br>
     Tombol tidak bereaksi? Buka halaman ini di Chrome.</p>
@@ -34,6 +35,7 @@
   var k = new URLSearchParams(location.search).get("k") || "";
   var apk = document.getElementById("unduh").href;
   var masuk = document.getElementById("masuk");
+  if (/^\d{6}$/.test(k)) document.getElementById("web").href = "main/?room=" + k;
   if (!/^\d{6}$/.test(k)) {
     masuk.style.display = "none";
     document.getElementById("judul").textContent = "Permainan papan jual beli tanah Nusantara.";
