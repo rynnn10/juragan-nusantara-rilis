@@ -82,6 +82,7 @@ Masuk lewat petak Ditangkap, kartu tertentu, atau tiga kali dobel. Keluar dengan
 - Pemain keluar atau diam lebih dari 1 menit: yang lain memilih **ganti bot** atau **eliminasi** (30 detik, seri berarti bot). Yang kembali mengambil alih lagi dari bot.
 
 **Aplikasi**
+- Donasi sukarela: tombol hati di menu membuka Saweria (ada QR dan salin link).
 - Update otomatis di dalam aplikasi: saat dibuka, membaca rilis terbaru di GitHub, mengunduh APK, mencocokkan SHA-256, lalu membuka pemasang Android. Ada video cara update dan gambar sebelum/sesudah.
 - Play Protect: aplikasi di luar Play Store bisa diberi peringatan "aplikasi tidak dikenal". Pilih "Tetap instal". Peringatan tidak bisa dihindari tanpa terbit di Play Store.
 - Update hanya terpasang bila `versionCode` naik dan ditandatangani kunci yang sama.
